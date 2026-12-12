@@ -1,6 +1,6 @@
 <p align='center'>
  <a href='https://freeshow.app/'>
-  <img src="/public/import-logos/firehouse.webp/ width=150 /> 
+   <img src="public/import-logos/firehouse.webp" alt="Firehouse logo" width="150">
  </a>
 </p>
 
