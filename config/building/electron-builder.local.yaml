@@ -5,4 +5,4 @@ win:
 
 mac:
     identity: null
-aftersign: null
+afterSign: null
