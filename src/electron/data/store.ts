@@ -143,7 +143,7 @@ export function createStores(previousLocation?: string | null, setup = false) {
 
 function getWritableConfigPath(previousLocation?: string | null): string | null {
     const downloadsPath = getMediaFolderPath("downloads")
-    const downloadsDataPath = downloadsPath ? path.join(downloadsPath, "FreeShow") : ""
+    const downloadsDataPath = downloadsPath ? path.join(downloadsPath, "Firehouse Present") : ""
 
     const candidates = [getDataFolderRoot(), previousLocation || getDefaultDataFolderRoot(), downloadsDataPath, appDataPath].filter((p): p is string => !!p)
     const uniqueCandidates = [...new Set(candidates)]

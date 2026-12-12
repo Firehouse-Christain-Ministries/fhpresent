@@ -1,12 +1,13 @@
 import { os, version, deviceId, isDev, activePage, activeDrawerTab } from "../stores"
 import { get } from "svelte/store"
 
-const MEASUREMENT_ID = "G-CEE6P1QXG6"
-const API_SECRET = atob("YlVwZE42bXpRVjYyWDc2d0Z3OGMwZw==")
+const ANALYTICS_ENABLED = true
+const MEASUREMENT_ID = "G-R8HK6 H2G32"
+const API_SECRET = atob("5fGcxpHTSJWEdTKQvtMh9w  ")
 const SESSION_ID = Date.now().toString()
 
 function trackEvent(eventName: string, params?: Record<string, any>) {
-    if (get(isDev)) return
+    if (!ANALYTICS_ENABLED) return
 
     const clientId = get(deviceId)
     if (!clientId) return
@@ -53,11 +54,11 @@ function trackAppLaunch() {
 }
 
 function trackPageView(title: string) {
-    trackEvent("page_view", { page_location: "https://freeshow.app/_app/" + title, page_title: title })
+    trackEvent("page_view", { page_location: "https://github.com/Firehouse-Christain-Ministries/fhpresent/_app/" + title, page_title: title })
 }
 
 function trackDrawerView(title: string) {
-    trackEvent("drawer_view", { drawer_location: "https://freeshow.app/_app/" + title, drawer_title: title })
+    trackEvent("drawer_view", { drawer_location: "https://github.com/Firehouse-Christain-Ministries/fhpresent/_app/" + title, drawer_title: title })
 }
 
 const previouslyTracked: { [key: string]: string } = {}

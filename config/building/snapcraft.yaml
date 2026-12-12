@@ -1,19 +1,19 @@
-name: freeshow
+name: firehouse
 version: PLACEHOLDER
-title: FreeShow
-summary: Show song lyrics and more for free!
-description: A dynamic, user-friendly, and open-source presenter built for all of your presentations.
+title: Firehouse Present
+summary: Show song lyrics and more at your Firehouse Organization.
+description: A dynamic, user-friendly, and open-source presenter built for all of your Firehouse presentations.
 contact:
-    - dev@freeshow.app
+    - firehouseministries@proton.me
 license: GPL-3.0-or-later
 donation:
     - https://churchapps.org/partner
 issues:
-    - https://github.com/churchapps/freeshow/issues
+    - https://github.com/rekisawesome/fhpresent/issues
 source-code:
-    - https://github.com/churchapps/freeshow
+    - https://github.com/rekisawesome/fhpresent
 website:
-    - https://freeshow.app
+    - https://github.com/rekisawesome/fhpresent
 platforms:
     amd64:
         build-on: amd64

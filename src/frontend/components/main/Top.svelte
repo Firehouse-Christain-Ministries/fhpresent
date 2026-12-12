@@ -100,12 +100,11 @@
         {#if !$saved && $os.platform !== "win32"}
             <div class="unsaved" />
         {/if}
-        <!-- logo -->
-        <h1 style="align-self: center;width: 100%;padding: 0px 10px;text-align: center;font-size: 1.8em;">FreeShow</h1>
-        <!-- <div class="logo">
-            <img style="height: 35px;" src="./import-logos/freeshow.webp" alt="FreeShow-logo" draggable={false} />
-            <h1 style="color: var(--text);font-size: 1.7em;">FreeShow</h1>
-        </div> -->
+<!-- logo -->
+        <div style="align-self: center;width: 100%;padding: 0px 10px;display: flex;align-items: center;gap: 10px;">
+        <img style="height: 30px;flex-shrink: 0;" src="./import-logos/firehouse.webp" alt="Firehouse-logo" draggable={false} />
+        <h1 style="font-size: 1.4em;white-space: nowrap;">Firehouse Present</h1>
+    </div>
     </span>
     <span>
         <TopButton id="show" />

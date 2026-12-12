@@ -99,7 +99,7 @@
     }
 
     $: if (item?.type === "slide_tracker" || activeItemId?.includes("tracker")) {
-        setBoxInputValue(stageSections, "default", "tracker.accent", "value", item?.tracker?.accent || $themes[$theme]?.colors?.secondary || "#F0008C")
+        setBoxInputValue(stageSections, "default", "tracker.accent", "value", item?.tracker?.accent || $themes[$theme]?.colors?.secondary || "#ff4d00")
 
         const metadataLabelMap: Record<string, string> = {
             number: "meta.number",

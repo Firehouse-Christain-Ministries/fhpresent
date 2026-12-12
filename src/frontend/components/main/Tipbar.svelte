@@ -10,7 +10,7 @@
     const ONE_DAY = 1000 * 60 * 60 * 24
 
     const messages = {
-        donate: "FreeShow is free because of the generous gifts of our users. Would you consider donating to FreeShow? With your help we can continue to meet the tech needs of the Church."
+        donate: "Firehouse Present is free because of the wonderful developers at Freeshow and they allow us to do this because of the generous gifts fom their users. Would you consider donating to them? With their help, this software will be continually developed by our church."
         // welcome: "Welcome to FreeShow! We're glad to have you here. Explore the features and let us know if you need any help getting started.",
         // update: "FreeShow has been updated to the latest version! Check out the new features and improvements we've made for a better experience."
     }
@@ -63,7 +63,7 @@
             {message}
 
             {#if activeMessage === "donate"}
-                <MaterialButton style="margin-left: 10px;padding: 2px 10px;background: linear-gradient(160deg, #f0008c 0%, #d100db 10%, #b300f0 30%, #9000f0 50%, #8000f0 100%) !important;" on:click={donate}>
+                <MaterialButton style="margin-left: 10px;padding: 2px 10px;background: linear-gradient(160deg, #ff763a 0%, #fc4c00 10%, #e14400 30%, a83300 50%, #942d00 100%) !important;" on:click={donate}>
                     <span style="font-weight: bold;color: white;">Donate</span>
                     <Icon id="launch" white />
                 </MaterialButton>
@@ -90,7 +90,7 @@
 
         /* border-top: 1px solid; */
         border-bottom: 2px solid;
-        border-image: linear-gradient(160deg, #8000f0 0%, #9000f0 10%, #b300f0 30%, #d100db 50%, #f0008c 100%) 1;
+        border-image: linear-gradient(160deg, #a83300 0%, #e14400 25%, #ff4d00 50%, #ff7134 75%, #ffae8b 100%) 1;
     }
 
     .text {

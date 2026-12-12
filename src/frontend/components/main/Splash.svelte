@@ -47,7 +47,7 @@
 </script>
 
 <Center class="context #splash">
-    <h1>FreeShow</h1>
+    <h2>Firehouse Present</h2>
     <p style="opacity: 0.7;">v{$version}</p>
     {#if $special.splashText}
         <p style="padding-top: 30px">
@@ -103,7 +103,10 @@
         font-size: 4em;
         overflow: initial;
     }
-
+    h2 {
+        font-size: 3em;
+        overflow: initial;
+        }
     p {
         overflow: initial;
     }

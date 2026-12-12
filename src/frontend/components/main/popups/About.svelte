@@ -24,8 +24,8 @@
 
 <div style="text-align: center;">
     <div class="logo">
-        <img style="height: 35px;" src="./import-logos/freeshow.webp" alt="FreeShow-logo" draggable={false} />
-        <h1 style="color: var(--text);font-size: 1.7em;">FreeShow</h1>
+        <img style="height: 35px;" src="./import-logos/firehouse.webp" alt="Firehouse-logo" draggable={false} />
+        <h1 style="color: var(--text);font-size: 1.7em;">Firehouse Present</h1>
     </div>
 
     <p style="font-size: 0.8em;margin-top: 2px;">
@@ -42,29 +42,21 @@
 
 <hr />
 
-<div class="main">
-    <div class="text">
-        <div>
-            • <T id="about.more" />
-            <Link url="https://churchapps.org/">ChurchApps</Link>
-        </div>
-        <div>
-            • <T id="about.report" />
-            <Link url="https://github.com/ChurchApps/FreeShow/issues">GitHub Issues</Link>
-        </div>
-        <div>
-            • <T id="about.translate" />
-            <Link url="https://app.transifex.com/nettbiter/freeshow/">Transifex</Link>
-        </div>
-        <!-- <div>
-            • <T id="about.mail" />
-            <Link url="mailto:dev@freeshow.app">dev@freeshow.app</Link>
-        </div> -->
-        <div>
-            • <T id="about.support" />!
-            <Link url="https://churchapps.org/partner#give">churchapps.org/partner</Link>
-        </div>
+<div class="text">
+    <div>
+        • Based on
+        <Link url="https://github.com/ChurchApps/FreeShow">FreeShow</Link>
+        by ChurchApps, licensed under GPL-3.0
     </div>
+    <div>
+        • Reach out to us at
+        <Link url="mailto:firehouseministries@proton.me">firehouseministries</Link>
+    </div>
+    <div>
+        • <T id="about.report" />
+        <Link url="https://github.com/Firehouse-Christain-Ministries/fhpresent/issues">GitHub Issues</Link>
+    </div>
+</div>
 
     <hr />
 
@@ -78,8 +70,7 @@
         </div>
     </div>
 
-    <div style="text-align: center;font-size: 0.7em;opacity: 0.5;margin-top: 12px;"><T id="about.made" /> Kristoffer Vassbø (2021)</div>
-</div>
+<div style="text-align: center;font-size: 0.7em;opacity: 0.5;margin-top: 12px;">Fork made by Parker Hall in the United States (2026)</div>
 
 <style>
     .main {

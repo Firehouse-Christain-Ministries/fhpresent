@@ -1,11 +1,11 @@
 {
-    "name": "freeshow",
-    "version": "1.6.8-beta.8",
+    "name": "firehousepresent",
+    "version": "0.0.1-alpha.0",
     "private": true,
     "main": "build/electron/index.js",
     "description": "Show song lyrics and more for free!",
-    "repository": "git@github.com:ChurchApps/FreeShow.git",
-    "author": "ChurchApps <support@livecs.org>",
+    "repository": "git@github.com:Firehouse-Christain-Ministries/fhpresent.git",
+    "author": "Parker Hall <firehouseministries@proton.me>",
     "license": "GPL-3.0",
     "engines": {
         "node": ">=22.12.0"

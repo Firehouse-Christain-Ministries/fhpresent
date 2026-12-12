@@ -23,18 +23,18 @@
 
     const gradientId = `icon-gradient-${uid(5)}`
     export let gradientColor: string | null = null
-    let baseColor = gradientColor || (gradient ? "#e800f0" : "#f0008c")
+    let baseColor = gradientColor || (gradient ? "#ff4d00" : "#ff4d00")
     $: if ($themes[$theme]) updateBaseColor()
     function updateBaseColor() {
         if (gradientColor || gradient) return
-        baseColor = $themes[$theme]?.colors?.secondary || "#f0008c"
+        baseColor = $themes[$theme]?.colors?.secondary || "#ff4d00"
     }
 
     // smaller change
     $: hsl = hexToHSL(baseColor)
-    $: colorStart = gradient ? (gradientColor ? hslToHex(hsl.h, hsl.s, Math.min(hsl.l + 15, 100)) : hslToHex(340, hsl.s, Math.min(hsl.l + 15, 100))) : hslToHex(hsl.h, hsl.s, Math.min(hsl.l + 6, 100)) // lighter
+    $: colorStart = gradient ? (gradientColor ? hslToHex(hsl.h, hsl.s, Math.min(hsl.l + 15, 100)) : "#ffae8b") : "#ffae8b" // lighter
     $: colorMid = baseColor
-    $: colorEnd = gradient ? (gradientColor ? hslToHex(hsl.h, hsl.s, Math.max(hsl.l - 30, 0)) : hslToHex(270, hsl.s, Math.max(hsl.l - 30, 0))) : hslToHex(hsl.h, hsl.s, Math.max(hsl.l - 6, 0)) // darker
+    $: colorEnd = gradient ? (gradientColor ? hslToHex(hsl.h, hsl.s, Math.max(hsl.l - 30, 0)) : "#a83300") : "#a83300" // darker
 
     $: width = size * (boxed ? 1.2 : 1) + "rem"
     $: height = size * (boxed ? 1.2 : 1) + "rem"
@@ -59,9 +59,9 @@
         {#if !white && colorMid && colorEnd && colorStart}
             <defs>
                 <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="100%">
-                    <!-- <stop offset="0%" stop-color="#f0008c" />
-                    <stop offset="50%" stop-color="#e800f0" />
-                    <stop offset="100%" stop-color="#8000f0" /> -->
+                    <!-- <stop offset="0%" stop-color="#ff4d00" />
+                    <stop offset="50%" stop-color="#ff4d00" />
+                    <stop offset="100%" stop-color="#a83300" /> -->
                     <stop offset="0%" stop-color={colorStart} />
                     <stop offset="50%" stop-color={colorMid} />
                     <stop offset="100%" stop-color={colorEnd} />
