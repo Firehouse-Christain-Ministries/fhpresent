@@ -46,23 +46,7 @@ If you notice a bug, or need a feature. Please create an [issue on GitHub](https
 
 ## Give feedback
 
-Feedback is welcome! Please [open a discussion here](https://github.com/orgs/ChurchApps/discussions/categories/freeshow) or send a mail to [dev@freeshow.app](mailto:dev@freeshow.app).
-
-## Help translate
-
-Head over to [FreeShow on Transifex](https://app.transifex.com/nettbiter/freeshow/) to request a language.
-
-## Help the development
-
-You are welcome to contribute to the code!
-
-1. Clone the code in this repo
-2. Install [Node.js](https://nodejs.org/en/download/)
-3. Install [Python 3.12](https://www.python.org/downloads/), and the [`setuptools`](https://pypi.org/project/setuptools/) package
-4. On Windows, download [Visual Studio](https://visualstudio.microsoft.com/downloads/) and install "Desktop development with C++", also select the "Windows 10 SDK"
-5. On Debian/Ubuntu, install the native build dependencies: `sudo apt-get install build-essential pkg-config libfontconfig1-dev libudev-dev libusb-1.0-0-dev`
-6. In the terminal, run: `npm install`
-7. To start the app, run: `npm start`
+Feedback is welcome! Please [open a discussion here](https://github.com/orgs/Firehouse-Christain-Ministries/discussions/categories/fhpresent) or send a mail to [firehouseministries@proton.me](mailto:firehouseministries@proton.me).
 
 ## This app was made with the help of AI
 
