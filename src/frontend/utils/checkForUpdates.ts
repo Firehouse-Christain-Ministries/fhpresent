@@ -8,7 +8,7 @@ interface UpdateData {
 }
 
 export async function getUpdateData(currentVersion: string, includeBeta: boolean): Promise<UpdateData> {
-    const response = await fetch("https://api.github.com/repos/ChurchApps/freeshow/releases")
+    const response = await fetch("https://api.github.com/repos/Firehouse-Christain-Ministries/fhpresent/releases")
     const data = await response.json()
 
     const latestAll = data.filter((a: any) => a.draft === false)[0]
