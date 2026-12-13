@@ -13,8 +13,7 @@
     let latestVersion = $popupData.latestVersion
 
     function download() {
-        const isBeta = latestVersion.includes("-beta")
-        sendMain(Main.URL, isBeta ? "https://github.com/ChurchApps/FreeShow/releases" : "https://freeshow.app/?download")
+        sendMain(Main.URL, isBeta ? "https://github.com/Firehouse-Christain-Ministries/fhpresent/releases")
 
         activePopup.set(null)
         popupData.set({})
