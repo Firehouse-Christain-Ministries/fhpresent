@@ -31,6 +31,7 @@
     <img style="width: 49%;" src="/images/prev1">
     <img style="width: 49%;" src="/images/prev2">
 </div>
+
 ## Short description
 
 Firehouse Present is a customized version of the free and open-source presentation program FreeShow that makes it easy to show text on a big screen. It supports stage display, remote control, media, and many other advanced features. It is open-sourced meaning anyone can contribute, which is how we customized FreeShow.
