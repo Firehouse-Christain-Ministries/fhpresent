@@ -13,11 +13,11 @@
 </p>
 
 <p align='center'>
-  <a href="https://github.com/ChurchApps/freeshow/releases"><img alt="Download" src="https://img.shields.io/github/downloads/ChurchApps/FreeShow/total?style=for-the-badge" /></a>
+  <a href="https://github.com/Firehouse-Christain-Ministries/fhpresent/releases"><img alt="Download" src="https://img.shields.io/github/downloads/Firehouse-Christain-Ministries/fhpresent/total?style=for-the-badge" /></a>
   &nbsp;
-  <a href="https://github.com/ChurchApps/freeshow/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-GPL-blue.svg?style=for-the-badge" /></a>
+  <a href="https://github.com/Firehouse-Christain-Ministries/fhpresent/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-GPL-blue.svg?style=for-the-badge" /></a>
   &nbsp;
-  <a href="https://github.com/ChurchApps/FreeShow/"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/ChurchApps/FreeShow?style=for-the-badge" /></a>
+  <a href="https://github.com/Firehouse-Christain-Ministries/fhpresent/"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Firehouse-Christain-Ministries/fhpresent?style=for-the-badge" /></a>
 </p>
 <br />
 
