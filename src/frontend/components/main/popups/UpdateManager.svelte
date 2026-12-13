@@ -51,10 +51,10 @@
         loading = false
     }
 
-    function downloadLatest() {
-        if (!hasUpdate || !latestVersion) return
+    function download() {
+        sendMain(Main.URL, "https://github.com/Firehouse-Christain-Ministries/fhpresent/releases")
 
-        sendMain(Main.URL, "https://github.com/Firehouse-Christain-Ministries/fhpresent/releases/latest")
+        activePopup.set(null)
     }
 
     onMount(checkUpdates)
