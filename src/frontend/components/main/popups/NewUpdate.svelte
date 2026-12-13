@@ -16,7 +16,7 @@
         sendMain(Main.URL, "https://github.com/Firehouse-Christain-Ministries/fhpresent/releases")
 
     activePopup.set(null)
-}
+    }
 
         activePopup.set(null)
         popupData.set({})
